@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Order | SwiftCart</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    .tracking-container {
+      max-width: 600px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .status-card {
+      background: white;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+    .status-icon {
+      font-size: 3.5rem;
+      color: var(--orange);
+      margin-bottom: 15px;
+    }
+    .timeline {
+      margin-top: 30px;
+      text-align: left;
+    }
+    .timeline-item {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 20px;
+      position: relative;
+    }
+    .timeline-dot {
+      width: 14px;
+      height: 14px;
+      background: var(--orange);
+      border-radius: 50%;
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+    .timeline-dot.pending {
+      background: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <a href="../index.html" class="logo" style="text-decoration:none;">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Swift<span class="orange">Cart</span></span>
+      </a>
+    </div>
+  </header>
+
+  <div class="tracking-container">
+    <div class="status-card">
+      <div class="status-icon"><i class="fas fa-box-open"></i></div>
+      <h2>Order Placed Successfully!</h2>
+      <p style="color:#64748b; margin:10px 0;">Payment Method: <strong>Cash on Delivery</strong></p>
+      <p id="orderId" style="font-weight:600; margin-bottom:20px;"></p>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div>
+            <strong>Order Confirmed</strong>
+            <p style="font-size:0.9rem; color:#64748b;">We have received your order</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot pending"></div>
+          <div>
+            <strong>Preparing Order</strong>
+            <p style="font-size:0.9rem; color:#64748b;">Your items are being packed</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot pending"></div>
+          <div>
+            <strong>Out for Delivery</strong>
+            <p style="font-size:0.9rem; color:#64748b;">Courier is on the way</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot pending"></div>
+          <div>
+            <strong>Delivered</strong>
+            <p style="font-size:0.9rem; color:#64748b;">Pay the courier on delivery</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="../index.html" class="btn btn-primary" style="margin-top:25px;">Continue Shopping</a>
+    </div>
+  </div>
+
+  <script>
+    const order = JSON.parse(localStorage.getItem('swiftcart_last_order'));
+    if (order) {
+      document.getElementById('orderId').textContent = `Order ID: ${order.id}`;
+    }
+  </script>
+</body>
+</html>

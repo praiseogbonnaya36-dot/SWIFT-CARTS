@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SwiftCart | Shop Fast. Delivered Faster.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <i class="fas fa-shopping-cart"></i>
+        <span>Swift<span class="orange">Cart</span></span>
+      </div>
+
+      <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search products, brands...">
+        <button><i class="fas fa-search"></i></button>
+      </div>
+
+      <div class="header-actions">
+        <a href="pages/cart.html" class="cart-icon">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+        <a href="pages/account.html" class="account-icon">
+          <i class="fas fa-user"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Shop Fast.<br>Delivered Faster.</h1>
+        <p>Get your favorite products delivered to your door — Pay on Delivery.</p>
+        <a href="#products" class="btn btn-primary">Start Shopping</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories">
+    <div class="container">
+      <h2>Shop by Category</h2>
+      <div class="category-grid">
+        <div class="category-card" data-category="grocery">
+          <i class="fas fa-shopping-basket"></i>
+          <span>Grocery</span>
+        </div>
+        <div class="category-card" data-category="electronics">
+          <i class="fas fa-headphones"></i>
+          <span>Electronics</span>
+        </div>
+        <div class="category-card" data-category="fashion">
+          <i class="fas fa-tshirt"></i>
+          <span>Fashion</span>
+        </div>
+        <div class="category-card" data-category="food">
+          <i class="fas fa-utensils"></i>
+          <span>Food</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <h2>Popular Products</h2>
+        <a href="pages/products.html">View All</a>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <!-- Products will be loaded by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="container features-grid">
+      <div class="feature-card">
+        <i class="fas fa-truck"></i>
+        <h3>Fast Delivery</h3>
+        <p>Get your order in under 60 minutes</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-money-bill-wave"></i>
+        <h3>Pay on Delivery</h3>
+        <p>No online payment required</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Secure & Reliable</h3>
+        <p>Trusted delivery every time</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 SwiftCart. All rights reserved.</p>
+      <p>Pay on Delivery • Fast • Reliable</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
